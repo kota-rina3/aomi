@@ -1,6 +1,6 @@
 # Aomi UI for PyQt6
 
-蓝海UI，是参考 DTK（deepin Tool Kit）设计规范，为 PyQt6 应用提供 deepin 风格控件的 UI 库。
+蓝海UI，是参考 DTK（deepin Tool Kit）设计规范，为 PyQt6 应用开发提供 deepin 风格控件的 UI 库。
 
 ## 特点
 
@@ -28,7 +28,6 @@ from Aomi.MainWindow import AomiWindow
 | 模块 | 控件 | 基类 | 说明 |
 | --- | --- | --- | --- |
 | [Color](/Aomi/doc/Color.md) | `Colors` | — | 设计规范颜色令牌 |
-| | `Colors` | `Enum` | 主题枚举 |
 | | `AomiTheme` | `QObject` | 主题管理器 |
 | | `make_shadow()` | — | 阴影效果工厂函数 |
 | [Button](/Aomi/doc/Button.md) | `AomiPushButton` | `QPushButton` | 圆角按钮 |
