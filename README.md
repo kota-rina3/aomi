@@ -2,6 +2,12 @@
 
 蓝海UI，是参考 DTK（deepin Tool Kit）设计规范，为 PyQt6 应用开发提供 deepin 风格控件的 UI 库。
 
+## 展示（Linux + Windows）
+
+<img width="1366" height="768" alt="aomi1" src="https://github.com/user-attachments/assets/822370dd-d778-45e2-8a98-9857c8dc46ea" />
+
+<img width="1366" height="768" alt="屏幕截图(527)" src="https://github.com/user-attachments/assets/f432c3a4-8ff7-4aeb-b9b5-16fa7a771d9a" />
+
 ## 特点
 
 - 圆角、柔和阴影、抗锯齿自绘控件
